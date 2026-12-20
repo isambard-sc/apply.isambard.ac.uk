@@ -9,8 +9,8 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 
 UKRI offers two rolling routes to Isambard-AI through the [AI Research Resource (AIRR)][iai-airr-call].
 
-* [AIRR Gateway][iai-airr-gateway] offers UK-based researchers in academia, industry and other organisations up to 10,000 GPU hours over three months.
-* [AIRR Rapid Access][iai-airr-rapid] offers UK-registered micro, small and medium-sized organisations up to 20,000 GPU hours over three months for early-stage AI product development.
+* [AIRR Gateway route][iai-airr-gateway], offering up to 10,000 GPU hours, for up to 3 months, designed for researchers from academia, industry, or other UK organisations
+* [AIRR Rapid Access route][iai-airr-rapid], offering up to 20,000 GPU hours, for up to 3 months, is open to UK-registered micro, small and medium organisations
 
 Check the guidance for your chosen route before applying through [AIRRPortal][airrportal].
 
